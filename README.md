@@ -1,2 +1,0 @@
-# essays
-nightly thoughts
